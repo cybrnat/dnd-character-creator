@@ -1,0 +1,9 @@
+All creatures—characters and monsters—have six abilities that measure physical and mental characteristics.
+
+Strength determines physical might. The more strength you have, the harder you hit.
+Dexterity determines speed, agility, reflexes, and balance. This ability affects your armour class and initiative.
+Constitution determined health and stamina. Your health pool is influenced by you constitution.
+Intelligence determines you reasoning and memory. Wizards use their intelligence to cast spells.
+Wisdom determines perceptiveness and mental fortitude. Clerics and druids use their wisdom to cast spells.
+Charisma determines your looks, confidence, poise, and charm. Bards, sorcerers, paladins and warlocks all cast spells using their charisma.
+
